@@ -1,0 +1,58 @@
+*{
+padding: 0;
+margin: 0;
+box-sizing: border-box;
+font-family: Georgia, 'Times New Roman', Times, serif;
+}
+main{
+background-color: rgb(209, 252, 252);
+
+}
+.verde{
+background-color: azure;
+min-height: 100vh;
+background-size: cover;
+border:  4px solid ;
+border-style: ridge;
+}
+.foto{
+background-image: url(Logo-Veredas.png);
+background-repeat: no-repeat;
+background-size: contain;
+height: 100px;
+margin: 0 ;
+border:  4px solid ;
+border-style: ridge;
+
+}
+
+
+
+
+
+
+.veredas{
+ color: rgb(130, 165, 147);
+display: flex;
+justify-content: center;
+justify-items: center;
+justify-self: center;
+margin: 0 100px ;
+border-radius: 10%;
+}
+
+.oi{
+    color: rgb(130, 165, 147);
+   
+
+ display: flex;
+justify-content: center;
+justify-items: center;
+justify-self: center;
+}
+h2{
+    
+display: flex;
+justify-content: flex-start;
+margin: 10px;
+}
